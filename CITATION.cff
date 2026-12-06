@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research prototype, please cite it as follows."
+title: "Adaptive College Football Rankings"
+authors:
+  - family-names: McNeil
+    given-names: Shane A.
+version: 0.1.0
+date-released: 2026-12-06
+type: software
