@@ -8,6 +8,8 @@ A transparent, opponent-aware rating prototype for FBS football. The project tes
 
 ![Official CFP bracket compared with the fresh-start model bracket](assets/2026-cfp-vs-model.png)
 
+For social sharing, use the portrait-sized [2026 bracket comparison graphic](assets/2026-cfp-vs-model-social.png) (1080 × 1350 PNG). Regenerate it with `python scripts/build_social_comparison.py`.
+
 The fresh-start 2026 model selects 9 of the official bracket's 12 teams. It elevates Texas Tech from the committee's No. 10 to model seed No. 5, and selects New Mexico as its highest-rated Group of Six team. The full seed lists and paths are in [`results/actual_cfp_bracket_2026.csv`](results/actual_cfp_bracket_2026.csv), [`results/current_2026_model_bracket_seeds.csv`](results/current_2026_model_bracket_seeds.csv), and [`results/2026_bracket_comparison.csv`](results/2026_bracket_comparison.csv).
 
 The 2026–27 season is the last under the 12-team format. The CFP has announced a 24-team format for 2027–28; this comparison intentionally applies the 2026 rules to the 2026 field.
